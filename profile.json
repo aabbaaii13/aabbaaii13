@@ -66,6 +66,14 @@
             "label": "Luau"
           },
           {
+            "icon": "brand:html",
+            "label": "HTML"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
             "icon": "brand:kotlin",
             "label": "Kotlin"
           }
